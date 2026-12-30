@@ -1,0 +1,87 @@
+[
+  {
+    "status": "ok",
+    "question": "What is average order value?",
+    "sql": "SELECT COUNT(DISTINCT \"Order ID\") AS orders, ROUND(SUM(\"Sales\"), 2) AS total_revenue, ROUND(SUM(\"Sales\") * 1.0 / COUNT(DISTINCT \"Order ID\"), 2) AS avg_order_value FROM \"superstore\" WHERE \"Sales\" IS NOT NULL LIMIT 50;",
+    "row_count": 1,
+    "data": [
+      {
+        "orders": 5009,
+        "total_revenue": 2297200.86,
+        "avg_order_value": 458.61
+      }
+    ]
+  },
+  {
+    "status": "ok",
+    "question": "Show total revenue by region",
+    "sql": "SELECT \"Region\" AS region, COUNT(*) AS order_lines, ROUND(SUM(\"Sales\"), 2) AS total_revenue FROM \"superstore\" WHERE \"Sales\" IS NOT NULL GROUP BY \"Region\" ORDER BY total_revenue DESC LIMIT 50;",
+    "row_count": 4,
+    "data": [
+      {
+        "region": "West",
+        "order_lines": 3203,
+        "total_revenue": 725457.82
+      },
+      {
+        "region": "East",
+        "order_lines": 2848,
+        "total_revenue": 678781.24
+      },
+      {
+        "region": "Central",
+        "order_lines": 2323,
+        "total_revenue": 501239.89
+      },
+      {
+        "region": "South",
+        "order_lines": 1620,
+        "total_revenue": 391721.91
+      }
+    ]
+  },
+  {
+    "status": "ok",
+    "question": "Show total revenue by category",
+    "sql": "SELECT \"Category\" AS category, ROUND(SUM(\"Sales\"), 2) AS total_revenue FROM \"superstore\" WHERE \"Sales\" IS NOT NULL GROUP BY \"Category\" ORDER BY total_revenue DESC LIMIT 50;",
+    "row_count": 3,
+    "data": [
+      {
+        "category": "Technology",
+        "total_revenue": 836154.03
+      },
+      {
+        "category": "Furniture",
+        "total_revenue": 741999.8
+      },
+      {
+        "category": "Office Supplies",
+        "total_revenue": 719047.03
+      }
+    ]
+  },
+  {
+    "status": "ok",
+    "question": "Show total revenue by year",
+    "sql": "SELECT SUBSTR(\"Order Date\", -4) AS order_year, ROUND(SUM(\"Sales\"), 2) AS total_revenue FROM \"superstore\" WHERE \"Sales\" IS NOT NULL GROUP BY order_year ORDER BY order_year LIMIT 50;",
+    "row_count": 4,
+    "data": [
+      {
+        "order_year": "2015",
+        "total_revenue": 484247.5
+      },
+      {
+        "order_year": "2016",
+        "total_revenue": 470532.51
+      },
+      {
+        "order_year": "2017",
+        "total_revenue": 609205.6
+      },
+      {
+        "order_year": "2018",
+        "total_revenue": 733215.26
+      }
+    ]
+  }
+]
