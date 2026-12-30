@@ -1,0 +1,67 @@
+{
+  "auto_eda": {
+    "file": "clean_data.csv",
+    "rows": 9993,
+    "columns": 14,
+    "duplicates": 0,
+    "null_columns": {
+      "mom_growth_pct": 79,
+      "moving_avg_4p": 282
+    },
+    "constant_columns": [
+      "country"
+    ]
+  },
+  "csv_kpis": {
+    "total_sales": 2296919.49,
+    "aov": 458.56
+  },
+  "sql_mode_superstore": {
+    "raw_rows": 10800,
+    "raw_orders": 5015,
+    "raw_sales": 2297200.86
+  },
+  "chart_specs": {
+    "plotly_region_bar": {
+      "type": "bar",
+      "x": [
+        "West",
+        "East",
+        "Central",
+        "South"
+      ],
+      "y": [
+        725457.82,
+        678499.87,
+        501239.89,
+        391721.9
+      ]
+    },
+    "echarts_year_line": {
+      "xAxis": {
+        "type": "category",
+        "data": [
+          "2015",
+          "2016",
+          "2017",
+          "2018"
+        ]
+      },
+      "yAxis": {
+        "type": "value"
+      },
+      "series": [
+        {
+          "type": "line",
+          "smooth": true,
+          "data": [
+            483966.13,
+            470532.51,
+            609205.6,
+            733215.26
+          ]
+        }
+      ]
+    }
+  }
+}
