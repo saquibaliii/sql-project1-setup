@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Week 7 Day 2 — CIA Auto EDA (ydata-profiling + SweetViz style)</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 28px; color: #1f2937; }
+    h1, h2 { color: #1e3a8a; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 22px; font-size: 13px; }
+    th, td { border: 1px solid #d1d5db; padding: 7px 10px; text-align: left; }
+    th { background: #1e3a8a; color: #ffffff; }
+    tr:nth-child(even) { background: #f8fafc; }
+  </style>
+</head>
+<body>
+  <h1>CIA Auto EDA Report — clean_data.csv</h1>
+  <p>Rows: 9,993 | Columns: 14 | Duplicates: 0 | Missing cells: 361</p>
+  <h2>Automated Data Quality Alerts</h2>
+  <ul><li>Constant column: country (1 unique value)</li><li>Missing values in mom_growth_pct: 79 (0.79%)</li><li>Missing values in moving_avg_4p: 282 (2.82%)</li></ul>
+  <h2>Variable Profile (ydata-profiling style)</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Column</th>
+      <th>Type</th>
+      <th>Unique</th>
+      <th>Missing</th>
+      <th>Missing %</th>
+      <th>Profile Summary</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>region</td>
+      <td>str</td>
+      <td>4</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>West (3203), East (2847)</td>
+    </tr>
+    <tr>
+      <td>country</td>
+      <td>str</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>United States (9993)</td>
+    </tr>
+    <tr>
+      <td>order_year</td>
+      <td>int64</td>
+      <td>4</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>mean=2016.72, std=1.12, median=2017.00, zeros=0</td>
+    </tr>
+    <tr>
+      <td>order_month</td>
+      <td>int64</td>
+      <td>12</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>mean=7.81, std=3.28, median=9.00, zeros=0</td>
+    </tr>
+    <tr>
+      <td>category</td>
+      <td>str</td>
+      <td>3</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>Office Supplies (6026), Furniture (2120)</td>
+    </tr>
+    <tr>
+      <td>sub_category</td>
+      <td>str</td>
+      <td>17</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>Binders (1523), Paper (1370)</td>
+    </tr>
+    <tr>
+      <td>product_name</td>
+      <td>str</td>
+      <td>1818</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>Staple envelope (48), Staples (46)</td>
+    </tr>
+    <tr>
+      <td>order_id</td>
+      <td>str</td>
+      <td>5009</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>CA-2018-100111 (14), CA-2018-157987 (12)</td>
+    </tr>
+    <tr>
+      <td>sales</td>
+      <td>float64</td>
+      <td>5825</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>mean=229.85, std=623.28, median=54.48, zeros=0</td>
+    </tr>
+    <tr>
+      <td>order_date</td>
+      <td>str</td>
+      <td>48</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2018-12-01 (462), 2018-11-01 (459)</td>
+    </tr>
+    <tr>
+      <td>mom_growth_pct</td>
+      <td>float64</td>
+      <td>47</td>
+      <td>79</td>
+      <td>0.79</td>
+      <td>mean=48.53, std=154.52, median=21.19, zeros=0</td>
+    </tr>
+    <tr>
+      <td>moving_avg_4p</td>
+      <td>float64</td>
+      <td>45</td>
+      <td>282</td>
+      <td>2.82</td>
+      <td>mean=52192.47, std=17371.50, median=48159.18, zeros=0</td>
+    </tr>
+    <tr>
+      <td>is_max_month</td>
+      <td>bool</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>mean=0.05, std=0.21, median=0.00, zeros=9534</td>
+    </tr>
+    <tr>
+      <td>is_min_month</td>
+      <td>bool</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>mean=0.00, std=0.07, median=0.00, zeros=9947</td>
+    </tr>
+  </tbody>
+</table>
+  <h2>Cohort Comparison by Year (SweetViz style)</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>order_year</th>
+      <th>rows</th>
+      <th>total_sales</th>
+      <th>mean_sales</th>
+      <th>median_sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2015</td>
+      <td>1992</td>
+      <td>483966.13</td>
+      <td>242.95</td>
+      <td>51.96</td>
+    </tr>
+    <tr>
+      <td>2016</td>
+      <td>2102</td>
+      <td>470532.51</td>
+      <td>223.85</td>
+      <td>59.90</td>
+    </tr>
+    <tr>
+      <td>2017</td>
+      <td>2587</td>
+      <td>609205.60</td>
+      <td>235.49</td>
+      <td>52.68</td>
+    </tr>
+    <tr>
+      <td>2018</td>
+      <td>3312</td>
+      <td>733215.26</td>
+      <td>221.38</td>
+      <td>53.81</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
