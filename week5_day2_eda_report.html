@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Week 5 Day 2 — Automated EDA Report (clean_data.csv)</title>
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; margin: 28px; color: #1f2937; }
+    h1 { margin-bottom: 4px; }
+    p.meta { color: #4b5563; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; font-size: 13px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px 10px; text-align: left; }
+    th { background: #1e3a8a; color: #ffffff; }
+    tr:nth-child(even) { background: #f9fafb; }
+  </style>
+</head>
+<body>
+  <h1>Automated EDA Report — clean_data.csv</h1>
+  <p class="meta">Rows: 9,993 | Columns: 14 | Duplicate rows: 0 | Total missing cells: 361</p>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Column</th>
+      <th>Dtype</th>
+      <th>Missing</th>
+      <th>Missing %</th>
+      <th>Unique</th>
+      <th>Summary / Top Values</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>region</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>4</td>
+      <td>West (3203), East (2847), Central (2323)</td>
+    </tr>
+    <tr>
+      <td>country</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1</td>
+      <td>United States (9993)</td>
+    </tr>
+    <tr>
+      <td>order_year</td>
+      <td>int64</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>4</td>
+      <td>mean=2016.72, std=1.12, median=2017.00, min=2015.00, max=2018.00</td>
+    </tr>
+    <tr>
+      <td>order_month</td>
+      <td>int64</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>12</td>
+      <td>mean=7.81, std=3.28, median=9.00, min=1.00, max=12.00</td>
+    </tr>
+    <tr>
+      <td>category</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>3</td>
+      <td>Office Supplies (6026), Furniture (2120), Technology (1847)</td>
+    </tr>
+    <tr>
+      <td>sub_category</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>17</td>
+      <td>Binders (1523), Paper (1370), Furnishings (957)</td>
+    </tr>
+    <tr>
+      <td>product_name</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>1818</td>
+      <td>Staple envelope (48), Staples (46), Easy-staple paper (46)</td>
+    </tr>
+    <tr>
+      <td>order_id</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5009</td>
+      <td>CA-2018-100111 (14), CA-2018-157987 (12), US-2017-108504 (11)</td>
+    </tr>
+    <tr>
+      <td>sales</td>
+      <td>float64</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>5825</td>
+      <td>mean=229.85, std=623.28, median=54.48, min=0.44, max=22638.48</td>
+    </tr>
+    <tr>
+      <td>order_date</td>
+      <td>str</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>48</td>
+      <td>2018-12-01 (462), 2018-11-01 (459), 2018-09-01 (459)</td>
+    </tr>
+    <tr>
+      <td>mom_growth_pct</td>
+      <td>float64</td>
+      <td>79</td>
+      <td>0.79</td>
+      <td>47</td>
+      <td>mean=48.53, std=154.52, median=21.19, min=-75.25, max=1132.13</td>
+    </tr>
+    <tr>
+      <td>moving_avg_4p</td>
+      <td>float64</td>
+      <td>282</td>
+      <td>2.82</td>
+      <td>45</td>
+      <td>mean=52192.47, std=17371.50, median=48159.18, min=25615.44, max=91980.18</td>
+    </tr>
+    <tr>
+      <td>is_max_month</td>
+      <td>bool</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>mean=0.05, std=0.21, median=0.00, min=0.00, max=1.00</td>
+    </tr>
+    <tr>
+      <td>is_min_month</td>
+      <td>bool</td>
+      <td>0</td>
+      <td>0.00</td>
+      <td>2</td>
+      <td>mean=0.00, std=0.07, median=0.00, min=0.00, max=1.00</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
