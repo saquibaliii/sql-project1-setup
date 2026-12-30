@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>CIA Frontend — Apache ECharts View</title>
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body style="font-family: Segoe UI, Arial, sans-serif; margin: 24px;">
+  <div id="chart" style="width: 100%; max-width: 920px; height: 460px; margin: auto;"></div>
+  <script>
+    const chart = echarts.init(document.getElementById('chart'));
+    chart.setOption({"title": {"text": "CIA Frontend (ECharts) \u2014 Yearly Revenue Trend", "left": "center"}, "tooltip": {"trigger": "axis"}, "xAxis": {"type": "category", "data": ["2015", "2016", "2017", "2018"]}, "yAxis": {"type": "value", "name": "Total Sales"}, "series": [{"name": "Total Sales", "type": "line", "smooth": true, "data": [483966.13, 470532.51, 609205.6, 733215.26], "itemStyle": {"color": "#0d9488"}, "lineStyle": {"width": 3}}]});
+  </script>
+</body>
+</html>

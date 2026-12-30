@@ -1,0 +1,41 @@
+{
+  "title": {
+    "text": "CIA Frontend (ECharts) \u2014 Yearly Revenue Trend",
+    "left": "center"
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ]
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Total Sales"
+  },
+  "series": [
+    {
+      "name": "Total Sales",
+      "type": "line",
+      "smooth": true,
+      "data": [
+        483966.13,
+        470532.51,
+        609205.6,
+        733215.26
+      ],
+      "itemStyle": {
+        "color": "#0d9488"
+      },
+      "lineStyle": {
+        "width": 3
+      }
+    }
+  ]
+}
