@@ -1,0 +1,48 @@
+{
+  "framework": "Pyramid Principle + 4-Act Story Arc (Hook, Context, Conflict, Action)",
+  "headline": "Order volume\u2014not ticket size\u2014explains the $333,735.92 gap between West and South.",
+  "acts": [
+    {
+      "act": "1. Hook (Lead Answer)",
+      "message": "West brings in $725,457.82 (31.58% share) vs. South at $391,721.90 (17.05% share)."
+    },
+    {
+      "act": "2. Context (Baseline Scale)",
+      "message": "Across 9,993 cleaned order lines (5,009 distinct orders), total sales are $2,296,919.49 with $458.56 AOV; Technology leads at $836,154.03 (36.40%)."
+    },
+    {
+      "act": "3. Conflict (Why Intuition Misleads)",
+      "message": "Order-line sales are heavily right-skewed (mean $229.85 vs. median $54.48), and one-way ANOVA across regions (F = 0.80, p = 0.49) shows no significant difference in average line size."
+    },
+    {
+      "act": "4. Action (Decision)",
+      "message": "Grow monthly order count in South (822 orders) instead of pushing discount-heavy basket promos, and track median line sales alongside outlier deals."
+    }
+  ],
+  "regional_evidence": [
+    {
+      "region": "West",
+      "orders": 1611,
+      "revenue": 725457.82,
+      "share_pct": 31.58
+    },
+    {
+      "region": "East",
+      "orders": 1401,
+      "revenue": 678499.87,
+      "share_pct": 29.54
+    },
+    {
+      "region": "Central",
+      "orders": 1175,
+      "revenue": 501239.89,
+      "share_pct": 21.82
+    },
+    {
+      "region": "South",
+      "orders": 822,
+      "revenue": 391721.9,
+      "share_pct": 17.05
+    }
+  ]
+}
