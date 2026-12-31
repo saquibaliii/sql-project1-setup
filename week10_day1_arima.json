@@ -1,0 +1,58 @@
+{
+  "months_observed": 48,
+  "order": [
+    1,
+    1,
+    1
+  ],
+  "adf_raw": {
+    "stat": -4.4936,
+    "p_value": 0.0002
+  },
+  "adf_first_diff": {
+    "stat": -9.0557,
+    "p_value": 0.0
+  },
+  "holdout_6m": {
+    "mae": 31469.44,
+    "rmse": 37544.32
+  },
+  "forecast_6m": [
+    {
+      "month": "2019-01",
+      "forecast": 75272.03,
+      "ci_low": 27360.78,
+      "ci_high": 123183.28
+    },
+    {
+      "month": "2019-02",
+      "forecast": 73326.78,
+      "ci_low": 21935.66,
+      "ci_high": 124717.91
+    },
+    {
+      "month": "2019-03",
+      "forecast": 72884.59,
+      "ci_low": 20128.33,
+      "ci_high": 125640.85
+    },
+    {
+      "month": "2019-04",
+      "forecast": 72784.07,
+      "ci_low": 19010.83,
+      "ci_high": 126557.31
+    },
+    {
+      "month": "2019-05",
+      "forecast": 72761.22,
+      "ci_low": 18054.3,
+      "ci_high": 127468.14
+    },
+    {
+      "month": "2019-06",
+      "forecast": 72756.02,
+      "ci_low": 17145.21,
+      "ci_high": 128366.84
+    }
+  ]
+}
