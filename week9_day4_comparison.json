@@ -1,0 +1,49 @@
+{
+  "model_name": "project1_monthly_revenue_forecaster",
+  "production_version": 1,
+  "production_run": "ols_time_and_volume",
+  "versions": [
+    {
+      "version": 1,
+      "stage": "Production",
+      "run_name": "ols_time_and_volume",
+      "run_id": "69047acd",
+      "rmse": 13431.8,
+      "mae": 11434.46,
+      "r2": 0.6822,
+      "features": "month_index,order_lines",
+      "alpha": "0.0",
+      "delta_rmse_vs_prod": 0.0,
+      "delta_mae_vs_prod": 0.0,
+      "delta_r2_vs_prod": 0.0
+    },
+    {
+      "version": 2,
+      "stage": "Staging",
+      "run_name": "ridge_time_and_volume",
+      "run_id": "97931604",
+      "rmse": 13432.09,
+      "mae": 11434.89,
+      "r2": 0.6822,
+      "features": "month_index,order_lines",
+      "alpha": "10.0",
+      "delta_rmse_vs_prod": 0.29,
+      "delta_mae_vs_prod": 0.43,
+      "delta_r2_vs_prod": 0.0
+    },
+    {
+      "version": 3,
+      "stage": "Archived",
+      "run_name": "ols_time_only",
+      "run_id": "8ecd08f2",
+      "rmse": 23409.6,
+      "mae": 18037.01,
+      "r2": 0.0348,
+      "features": "month_index",
+      "alpha": "0.0",
+      "delta_rmse_vs_prod": 9977.8,
+      "delta_mae_vs_prod": 6602.55,
+      "delta_r2_vs_prod": -0.6474
+    }
+  ]
+}
