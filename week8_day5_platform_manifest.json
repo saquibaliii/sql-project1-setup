@@ -1,0 +1,29 @@
+{
+  "platform": "Project 1 \u2014 End-to-End AI Data Platform",
+  "artifacts_present": {
+    "clean_data.csv": true,
+    "project1_analytics.db": true,
+    "week8_day1_groq_summary.json": true,
+    "week8_day2_recommendations.json": true,
+    "week8_day3_executive_report.pptx": true,
+    "week8_day4_api.py": true,
+    "week8_day4_openapi.json": true
+  },
+  "csv_metrics": {
+    "rows": 9993,
+    "distinct_orders": 5009,
+    "total_revenue": 2296919.49,
+    "avg_order_value": 458.56
+  },
+  "sqlite_raw_metrics": {
+    "table": "superstore",
+    "rows": 10800,
+    "total_sales": 2297200.86
+  },
+  "api_route_status": {
+    "/health": 200,
+    "/kpis": 200,
+    "/executive-summary": 200,
+    "/recommendations": 200
+  }
+}
