@@ -1,0 +1,30 @@
+{
+  "mode": "deterministic_fallback",
+  "model": "local-grounded-template",
+  "insights_payload": {
+    "dataset": "clean_data.csv",
+    "rows": 9993,
+    "total_revenue": 2296919.49,
+    "distinct_orders": 5009,
+    "avg_order_value": 458.56,
+    "revenue_by_region": {
+      "West": 725457.82,
+      "East": 678499.87,
+      "Central": 501239.89,
+      "South": 391721.9
+    },
+    "revenue_by_category": {
+      "Technology": 836154.03,
+      "Furniture": 741718.42,
+      "Office Supplies": 719047.03
+    },
+    "revenue_by_year": {
+      "2015": 483966.13,
+      "2016": 470532.51,
+      "2017": 609205.6,
+      "2018": 733215.26
+    },
+    "stats_note": "Mean order line = 229.85 vs median = 54.48 (skew = 12.97); regional ANOVA F = 0.80, p = 0.49 (not significant)."
+  },
+  "executive_summary": "\u2022 Overall scale: $2,296,919.49 across 5,009 distinct orders (9,993 rows), with an average order value of $458.56.\n\u2022 Regional mix: West leads at $725,457.82 while South trails at $391,721.90; ANOVA (F = 0.80, p = 0.49) shows volume drives total revenue gaps rather than order-line size.\n\u2022 Category leader: Technology contributes $836,154.03, the largest share of sales.\n\u2022 Distribution profile: Order lines are right-skewed (mean $229.85 vs. median $54.48, skew 12.97).\n\u2022 Next action: Grow order frequency in South and track high-value outlier deals separately."
+}
