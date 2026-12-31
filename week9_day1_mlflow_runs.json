@@ -1,0 +1,29 @@
+[
+  {
+    "run_name": "ols_time_only",
+    "run_id": "8ecd08f2",
+    "features": "month_index",
+    "alpha": 0.0,
+    "mae": 18037.01,
+    "rmse": 23409.6,
+    "r2": 0.0348
+  },
+  {
+    "run_name": "ols_time_and_volume",
+    "run_id": "69047acd",
+    "features": "month_index, order_lines",
+    "alpha": 0.0,
+    "mae": 11434.46,
+    "rmse": 13431.8,
+    "r2": 0.6822
+  },
+  {
+    "run_name": "ridge_time_and_volume",
+    "run_id": "97931604",
+    "features": "month_index, order_lines",
+    "alpha": 10.0,
+    "mae": 11434.89,
+    "rmse": 13432.09,
+    "r2": 0.6822
+  }
+]
