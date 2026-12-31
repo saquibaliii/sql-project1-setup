@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-31T13:46:23.977665+00:00",
+  "repository": "https://github.com",
+  "total_files_in_workspace": 134,
+  "artifact_breakdown": {
+    "notebooks (.ipynb)": 46,
+    "python (.py)": 3,
+    "sql (.sql)": 4,
+    "json (.json)": 23,
+    "decks/bi (.pptx/.pbix/.xlsx)": 5,
+    "html (.html)": 6,
+    "images (.png)": 39
+  },
+  "demo_duration": "5 minutes",
+  "demo_runbook": [
+    {
+      "segment": "0:00\u20130:45",
+      "topic": "Problem & Data Foundation",
+      "artifact": "clean_data.csv / project1_analytics.db",
+      "talking_point": "Cleaned dataset has 9,993 rows, 5,009 distinct orders, $2,296,919.49 sales, and $458.56 AOV alongside the raw 10,800-row superstore SQLite table."
+    },
+    {
+      "segment": "0:45\u20131:45",
+      "topic": "Statistical Findings & Story",
+      "artifact": "week11_day5_stakeholder_deck.pptx",
+      "talking_point": "Order-line sales are right-skewed (mean $229.85 vs. median $54.48, skew 12.97); regional ANOVA (F = 0.80, p = 0.49) shows order volume drives the West vs. South gap."
+    },
+    {
+      "segment": "1:45\u20132:45",
+      "topic": "NL-to-SQL & Self-Serve BI",
+      "artifact": "week7_day4_cia_sql_backend.ipynb / week11_day4_metabase_catalog.json",
+      "talking_point": "Read-only SELECT/WITH guardrails with automatic LIMIT clauses and quoted SQLite identifiers across Superset and Metabase schemas."
+    },
+    {
+      "segment": "2:45\u20133:45",
+      "topic": "Tracking, Forecasting & Anomalies",
+      "artifact": "week9_mlflow.db / week10_day5_forecast_summary.json",
+      "talking_point": "SQLite experiment registry, A/B test tracking, ARIMA(1,1,1) + Prophet-style Indian FY ensemble, and 3-way consensus anomaly detection."
+    },
+    {
+      "segment": "3:45\u20135:00",
+      "topic": "API Serving, Speed & Security",
+      "artifact": "week8_day4_api.py / clean_data.parquet / week12_day3_security_audit.json",
+      "talking_point": "GET-only FastAPI endpoints (/health, /kpis, /executive-summary, /recommendations), ZSTD Parquet + TTL/mtime query cache, and 0 leaked secrets."
+    }
+  ]
+}
