@@ -1,0 +1,88 @@
+{
+  "dashboard_title": "Stakeholder Executive & Ops View (superstore)",
+  "database": "project1_analytics.db",
+  "dataset_sql": "SELECT\n    \"Order ID\" AS order_id,\n    \"Order Date\" AS order_date,\n    SUBSTR(\"Order Date\", -4) AS order_year,\n    \"Region\" AS region,\n    \"Segment\" AS segment,\n    \"Category\" AS category,\n    \"Sales\" AS sales\nFROM \"superstore\"\nWHERE \"Sales\" IS NOT NULL\nLIMIT 20000;",
+  "native_filters": [
+    "region",
+    "segment",
+    "indian_fy_qtr"
+  ],
+  "stakeholder_slices": [
+    {
+      "audience": "Executive Leadership",
+      "slice": "Big Number KPI + Indian FY Quarter Trend"
+    },
+    {
+      "audience": "Regional Sales Leads",
+      "slice": "Regional Revenue Share vs. Distinct Orders"
+    },
+    {
+      "audience": "CRM & Category Ops",
+      "slice": "Revenue Mix by Segment"
+    }
+  ],
+  "headline_kpis": {
+    "rows": 9994,
+    "distinct_orders": 5009,
+    "total_sales": 2297200.86,
+    "avg_order_value": 458.61
+  },
+  "by_region": [
+    {
+      "region": "West",
+      "orders": 1611,
+      "revenue": 725457.82,
+      "share_pct": 31.58
+    },
+    {
+      "region": "East",
+      "orders": 1401,
+      "revenue": 678781.24,
+      "share_pct": 29.55
+    },
+    {
+      "region": "Central",
+      "orders": 1175,
+      "revenue": 501239.89,
+      "share_pct": 21.82
+    },
+    {
+      "region": "South",
+      "orders": 822,
+      "revenue": 391721.9,
+      "share_pct": 17.05
+    }
+  ],
+  "by_segment": [
+    {
+      "segment": "Consumer",
+      "sales": 1161401.34
+    },
+    {
+      "segment": "Corporate",
+      "sales": 706146.37
+    },
+    {
+      "segment": "Home Office",
+      "sales": 429653.15
+    }
+  ],
+  "by_indian_fy_qtr": [
+    {
+      "indian_fy_qtr": "Q1 (Apr-Jun)",
+      "sales": 445509.62
+    },
+    {
+      "indian_fy_qtr": "Q2 (Jul-Sep)",
+      "sales": 613932.11
+    },
+    {
+      "indian_fy_qtr": "Q3 (Oct-Dec)",
+      "sales": 878077.56
+    },
+    {
+      "indian_fy_qtr": "Q4 (Jan-Mar)",
+      "sales": 359681.58
+    }
+  ]
+}
