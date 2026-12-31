@@ -1,0 +1,57 @@
+{
+  "model_style": "Prophet-compatible additive trend + Fourier(K=3) + Indian market regressors",
+  "months_observed": 48,
+  "holdout_6m": {
+    "mae": 14873.7,
+    "rmse": 18549.96
+  },
+  "indian_regressor_effects": {
+    "diwali_festive_oct_nov": -41332.92,
+    "india_fy_q4_close_mar": 14222.57,
+    "india_fy_q1_start_apr": -13594.79
+  },
+  "forecast_6m": [
+    {
+      "ds": "2019-01-01",
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "yhat": 43497.86,
+      "yhat_lower": 23228.63,
+      "yhat_upper": 63767.09
+    },
+    {
+      "ds": "2019-02-01",
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "yhat": 33203.3,
+      "yhat_lower": 12934.07,
+      "yhat_upper": 53472.53
+    },
+    {
+      "ds": "2019-03-01",
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "yhat": 68607.66,
+      "yhat_lower": 48338.43,
+      "yhat_upper": 88876.89
+    },
+    {
+      "ds": "2019-04-01",
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "yhat": 53773.35,
+      "yhat_lower": 33504.12,
+      "yhat_upper": 74042.58
+    },
+    {
+      "ds": "2019-05-01",
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "yhat": 59249.86,
+      "yhat_lower": 38980.63,
+      "yhat_upper": 79519.09
+    },
+    {
+      "ds": "2019-06-01",
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "yhat": 53439.02,
+      "yhat_lower": 33169.79,
+      "yhat_upper": 73708.25
+    }
+  ]
+}
