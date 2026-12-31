@@ -1,0 +1,87 @@
+{
+  "mode": "deterministic_fallback",
+  "model": "local-grounded-template",
+  "evidence": {
+    "total_revenue": 2296919.49,
+    "regions": [
+      {
+        "region": "West",
+        "rows": 3203,
+        "orders": 1611,
+        "revenue": 725457.82,
+        "share_pct": 31.58
+      },
+      {
+        "region": "East",
+        "rows": 2847,
+        "orders": 1401,
+        "revenue": 678499.87,
+        "share_pct": 29.54
+      },
+      {
+        "region": "Central",
+        "rows": 2323,
+        "orders": 1175,
+        "revenue": 501239.89,
+        "share_pct": 21.82
+      },
+      {
+        "region": "South",
+        "rows": 1620,
+        "orders": 822,
+        "revenue": 391721.9,
+        "share_pct": 17.05
+      }
+    ],
+    "categories": [
+      {
+        "category": "Technology",
+        "rows": 1847,
+        "revenue": 836154.03,
+        "share_pct": 36.4
+      },
+      {
+        "category": "Furniture",
+        "rows": 2120,
+        "revenue": 741718.42,
+        "share_pct": 32.29
+      },
+      {
+        "category": "Office Supplies",
+        "rows": 6026,
+        "revenue": 719047.03,
+        "share_pct": 31.3
+      }
+    ],
+    "top_3_sub_categories": [
+      {
+        "sub_category": "Phones",
+        "sales": 330007.05
+      },
+      {
+        "sub_category": "Chairs",
+        "sales": 328167.73
+      },
+      {
+        "sub_category": "Storage",
+        "sales": 223843.61
+      }
+    ],
+    "bottom_3_sub_categories": [
+      {
+        "sub_category": "Fasteners",
+        "sales": 3024.28
+      },
+      {
+        "sub_category": "Labels",
+        "sales": 12486.31
+      },
+      {
+        "sub_category": "Envelopes",
+        "sales": 16476.4
+      }
+    ],
+    "stat_context": "Regional ANOVA F = 0.80, p = 0.49 (order volume drives regional totals); sales skew = 12.97."
+  },
+  "recommendations_narrative": "1. Lift order frequency in South: currently $391,721.90 (17.05% share, 822 orders) vs. West at $725,457.82 (31.58%). Because regional ANOVA (F = 0.80, p = 0.49) shows volume drives the gap, track monthly orders.\n2. Protect stock and availability in Technology ($836,154.03, 36.40% share) and top sub-category Phones ($330,007.05). Track fill rate and repeat orders.\n3. Audit slow-moving sub-category Fasteners ($3,024.28) for bundle or catalog pruning. Track 90-day revenue lift.\n4. Separate enterprise outlier orders from median basket reporting (skew = 12.97). Track median order-line sales."
+}
