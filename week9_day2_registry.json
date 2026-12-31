@@ -1,0 +1,32 @@
+[
+  {
+    "model_name": "project1_monthly_revenue_forecaster",
+    "version": 1,
+    "run_id": "69047acd",
+    "run_name": "ols_time_and_volume",
+    "stage": "Production",
+    "rmse": 13431.8,
+    "mae": 11434.46,
+    "r2": 0.6822
+  },
+  {
+    "model_name": "project1_monthly_revenue_forecaster",
+    "version": 2,
+    "run_id": "97931604",
+    "run_name": "ridge_time_and_volume",
+    "stage": "Staging",
+    "rmse": 13432.09,
+    "mae": 11434.89,
+    "r2": 0.6822
+  },
+  {
+    "model_name": "project1_monthly_revenue_forecaster",
+    "version": 3,
+    "run_id": "8ecd08f2",
+    "run_name": "ols_time_only",
+    "stage": "Archived",
+    "rmse": 23409.6,
+    "mae": 18037.01,
+    "r2": 0.0348
+  }
+]
