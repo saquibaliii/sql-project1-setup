@@ -1,0 +1,30 @@
+{
+  "experiment": "project1_ab_test_tracking",
+  "variants": [
+    {
+      "variant": "A_control",
+      "run_id": "146f2e92",
+      "orders": 2508,
+      "mean_aov": 447.49,
+      "median_aov": 147.03,
+      "total_revenue": 1122310.61
+    },
+    {
+      "variant": "B_treatment",
+      "run_id": "2d56e8fd",
+      "orders": 2501,
+      "mean_aov": 476.91,
+      "median_aov": 161.23,
+      "total_revenue": 1192740.15
+    }
+  ],
+  "welch_t_stat": 1.0719,
+  "p_value": 0.2838,
+  "aov_diff_usd": 29.41,
+  "lift_pct": 6.57,
+  "ci_95_usd": [
+    -24.37,
+    83.19
+  ],
+  "decision": "Hold (not significant at alpha = 0.05)"
+}
