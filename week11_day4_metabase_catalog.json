@@ -1,0 +1,134 @@
+{
+  "platform": "Metabase Self-Serve BI Setup (Local SQLite Mirror)",
+  "database": "project1_analytics.db",
+  "docker_launch_cmd": "docker run -d -p 3000:3000 --name metabase metabase/metabase:latest",
+  "semantic_model": {
+    "model_name": "Superstore Sales (Self-Serve Model)",
+    "source_table": "superstore",
+    "dimensions": [
+      {
+        "field": "order_id",
+        "display_name": "Order ID",
+        "semantic_type": "type/PK"
+      },
+      {
+        "field": "order_date",
+        "display_name": "Order Date",
+        "semantic_type": "type/CreationDate"
+      },
+      {
+        "field": "region",
+        "display_name": "Region",
+        "semantic_type": "type/Category"
+      },
+      {
+        "field": "segment",
+        "display_name": "Customer Segment",
+        "semantic_type": "type/Category"
+      },
+      {
+        "field": "category",
+        "display_name": "Product Category",
+        "semantic_type": "type/Category"
+      },
+      {
+        "field": "sub_category",
+        "display_name": "Sub-Category",
+        "semantic_type": "type/Category"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "Total Sales",
+        "expression": "ROUND(SUM(\"Sales\"), 2)"
+      },
+      {
+        "name": "Distinct Orders",
+        "expression": "COUNT(DISTINCT \"Order ID\")"
+      },
+      {
+        "name": "Average Order Value",
+        "expression": "ROUND(SUM(\"Sales\") * 1.0 / COUNT(DISTINCT \"Order ID\"), 2)"
+      }
+    ]
+  },
+  "saved_questions": [
+    {
+      "id": 1,
+      "collection": "Executive Pulse",
+      "title": "Headline Sales & Order KPIs",
+      "visualization": "scalar",
+      "sql": "SELECT COUNT(*) AS rows, COUNT(DISTINCT \"Order ID\") AS orders, ROUND(SUM(\"Sales\"), 2) AS total_sales, ROUND(SUM(\"Sales\") * 1.0 / COUNT(DISTINCT \"Order ID\"), 2) AS aov FROM \"superstore\" WHERE \"Sales\" IS NOT NULL LIMIT 1;",
+      "preview_rows": [
+        {
+          "rows": 9994,
+          "orders": 5009,
+          "total_sales": 2297200.86,
+          "aov": 458.61
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "collection": "Regional Self-Serve",
+      "title": "Sales & Orders by Region",
+      "visualization": "bar",
+      "sql": "SELECT \"Region\" AS region, COUNT(DISTINCT \"Order ID\") AS orders, ROUND(SUM(\"Sales\"), 2) AS total_sales FROM \"superstore\" WHERE \"Sales\" IS NOT NULL GROUP BY \"Region\" ORDER BY total_sales DESC LIMIT 20;",
+      "preview_rows": [
+        {
+          "region": "West",
+          "orders": 1611,
+          "total_sales": 725457.82
+        },
+        {
+          "region": "East",
+          "orders": 1401,
+          "total_sales": 678781.24
+        },
+        {
+          "region": "Central",
+          "orders": 1175,
+          "total_sales": 501239.89
+        },
+        {
+          "region": "South",
+          "orders": 822,
+          "total_sales": 391721.91
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "collection": "Catalog Self-Serve",
+      "title": "Top 6 Sub-Categories by Sales",
+      "visualization": "row",
+      "sql": "SELECT \"Sub-Category\" AS sub_category, ROUND(SUM(\"Sales\"), 2) AS total_sales FROM \"superstore\" WHERE \"Sales\" IS NOT NULL GROUP BY \"Sub-Category\" ORDER BY total_sales DESC LIMIT 6;",
+      "preview_rows": [
+        {
+          "sub_category": "Phones",
+          "total_sales": 330007.05
+        },
+        {
+          "sub_category": "Chairs",
+          "total_sales": 328449.1
+        },
+        {
+          "sub_category": "Storage",
+          "total_sales": 223843.61
+        },
+        {
+          "sub_category": "Tables",
+          "total_sales": 206965.53
+        },
+        {
+          "sub_category": "Binders",
+          "total_sales": 203412.73
+        },
+        {
+          "sub_category": "Machines",
+          "total_sales": 189238.63
+        }
+      ]
+    }
+  ]
+}
