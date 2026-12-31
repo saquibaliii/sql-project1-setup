@@ -1,0 +1,60 @@
+{
+  "reviewed_at": "2026-12-31T13:40:48.408844+00:00",
+  "overall_readiness_pct": 100.0,
+  "layers": [
+    {
+      "layer": "1_data_storage",
+      "present": 2,
+      "expected": 2,
+      "readiness_pct": 100.0,
+      "missing": []
+    },
+    {
+      "layer": "2_nl2sql_and_bi",
+      "present": 4,
+      "expected": 4,
+      "readiness_pct": 100.0,
+      "missing": []
+    },
+    {
+      "layer": "3_tracking_and_forecasting",
+      "present": 6,
+      "expected": 6,
+      "readiness_pct": 100.0,
+      "missing": []
+    },
+    {
+      "layer": "4_narratives_and_decks",
+      "present": 4,
+      "expected": 4,
+      "readiness_pct": 100.0,
+      "missing": []
+    },
+    {
+      "layer": "5_api_serving",
+      "present": 3,
+      "expected": 3,
+      "readiness_pct": 100.0,
+      "missing": []
+    }
+  ],
+  "live_checks": {
+    "clean_data_rows": 9993,
+    "clean_data_sales": 2296919.49,
+    "sqlite_superstore_rows": 10800,
+    "sqlite_superstore_sales": 2297200.86,
+    "mlflow_sqlite_runs": 9,
+    "api_routes": {
+      "/health": 200,
+      "/kpis": 200,
+      "/executive-summary": 200,
+      "/recommendations": 200
+    }
+  },
+  "hardening_recommendations": [
+    "High: Replace repeated pd.read_csv() calls inside /kpis with cached DuckDB/Parquet reads.",
+    "High: Move secrets (GROQ_API_KEY) and paths to environment variables (.env) before containerizing.",
+    "Medium: Isolate Python <3.12 packages (pandasai, full mlflow server) in a dedicated Python 3.11 venv.",
+    "Medium: Add automated pytest smoke checks in GitHub Actions for SQL guardrails and API routes."
+  ]
+}
