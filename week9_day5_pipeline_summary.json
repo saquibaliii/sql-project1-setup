@@ -1,0 +1,67 @@
+{
+  "pipeline_run_at": "2026-12-31T12:25:24.484939+00:00",
+  "dataset_rows": 9993,
+  "months_total": 48,
+  "train_months": 38,
+  "test_months": 10,
+  "total_logged_runs_in_db": 9,
+  "registered_model": "project1_monthly_revenue_forecaster",
+  "champion": {
+    "version": 1,
+    "stage": "Production",
+    "run_name": "pipeline_ols_time_volume",
+    "run_id": "6702f217",
+    "features": "month_index, order_lines",
+    "alpha": 0.0,
+    "rmse": 13431.8,
+    "mae": 11434.46,
+    "r2": 0.6822
+  },
+  "versions": [
+    {
+      "version": 1,
+      "stage": "Production",
+      "run_name": "pipeline_ols_time_volume",
+      "run_id": "6702f217",
+      "features": "month_index, order_lines",
+      "alpha": 0.0,
+      "rmse": 13431.8,
+      "mae": 11434.46,
+      "r2": 0.6822
+    },
+    {
+      "version": 2,
+      "stage": "Staging",
+      "run_name": "pipeline_ridge_a10",
+      "run_id": "2db362d1",
+      "features": "month_index, order_lines",
+      "alpha": 10.0,
+      "rmse": 13432.09,
+      "mae": 11434.89,
+      "r2": 0.6822
+    },
+    {
+      "version": 3,
+      "stage": "Archived",
+      "run_name": "pipeline_ridge_a50",
+      "run_id": "18e5530e",
+      "features": "month_index, order_lines",
+      "alpha": 50.0,
+      "rmse": 13433.21,
+      "mae": 11436.6,
+      "r2": 0.6822
+    },
+    {
+      "version": 4,
+      "stage": "Archived",
+      "run_name": "pipeline_ols_time_only",
+      "run_id": "3cb80614",
+      "features": "month_index",
+      "alpha": 0.0,
+      "rmse": 23409.6,
+      "mae": 18037.01,
+      "r2": 0.0348
+    }
+  ],
+  "ab_test_decision": "Hold (not significant at alpha = 0.05)"
+}
