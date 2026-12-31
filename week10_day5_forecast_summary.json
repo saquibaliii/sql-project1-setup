@@ -1,0 +1,70 @@
+{
+  "project": "Week 10 Capstone \u2014 Sales Forecasting Dashboard",
+  "artifacts_ready": {
+    "week10_day1_arima.json": true,
+    "week10_day2_prophet.json": true,
+    "week10_day3_anomalies.json": true,
+    "week10_day4_streamlit_app.py": true,
+    "week10_day4_plotly_forecast.html": true
+  },
+  "holdout_6m_rmse": {
+    "arima_1_1_1": 37544.32,
+    "prophet_indian_fy": 18549.96
+  },
+  "ensemble_weights": {
+    "arima": 0.3307,
+    "prophet_indian_fy": 0.6693
+  },
+  "projected_6m_total": 354105.17,
+  "consensus_anomalies_3_of_3": 0,
+  "forecast_6m_ensemble": [
+    {
+      "ds": "2019-01-01",
+      "month": "2019-01",
+      "arima_yhat": 75272.03,
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "prophet_yhat": 43497.86,
+      "ensemble_yhat": 54005.58
+    },
+    {
+      "ds": "2019-02-01",
+      "month": "2019-02",
+      "arima_yhat": 73326.78,
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "prophet_yhat": 33203.3,
+      "ensemble_yhat": 46472.13
+    },
+    {
+      "ds": "2019-03-01",
+      "month": "2019-03",
+      "arima_yhat": 72884.59,
+      "indian_fy_quarter": "Q4 (Jan-Mar)",
+      "prophet_yhat": 68607.66,
+      "ensemble_yhat": 70022.04
+    },
+    {
+      "ds": "2019-04-01",
+      "month": "2019-04",
+      "arima_yhat": 72784.07,
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "prophet_yhat": 53773.35,
+      "ensemble_yhat": 60060.2
+    },
+    {
+      "ds": "2019-05-01",
+      "month": "2019-05",
+      "arima_yhat": 72761.22,
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "prophet_yhat": 59249.86,
+      "ensemble_yhat": 63718.07
+    },
+    {
+      "ds": "2019-06-01",
+      "month": "2019-06",
+      "arima_yhat": 72756.02,
+      "indian_fy_quarter": "Q1 (Apr-Jun)",
+      "prophet_yhat": 53439.02,
+      "ensemble_yhat": 59827.15
+    }
+  ]
+}
