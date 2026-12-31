@@ -1,0 +1,84 @@
+{
+  "audited_at": "2026-12-31T13:44:17.865104+00:00",
+  "scanned_files": 71,
+  "secret_hits": [],
+  "sql_guardrail_tests": [
+    {
+      "case": "stacked_drop",
+      "expected_block": true,
+      "actual_block": true,
+      "passed": true
+    },
+    {
+      "case": "direct_delete",
+      "expected_block": true,
+      "actual_block": true,
+      "passed": true
+    },
+    {
+      "case": "pragma_probe",
+      "expected_block": true,
+      "actual_block": true,
+      "passed": true
+    },
+    {
+      "case": "valid_select",
+      "expected_block": false,
+      "actual_block": false,
+      "passed": true
+    }
+  ],
+  "pii_columns": {
+    "clean_data_csv": [],
+    "sqlite_superstore": [
+      "Customer ID",
+      "Customer Name",
+      "Postal Code"
+    ]
+  },
+  "api_routes": [
+    {
+      "route": "/health",
+      "method": "GET"
+    },
+    {
+      "route": "/kpis",
+      "method": "GET"
+    },
+    {
+      "route": "/executive-summary",
+      "method": "GET"
+    },
+    {
+      "route": "/recommendations",
+      "method": "GET"
+    }
+  ],
+  "controls": [
+    {
+      "control": "Hardcoded Secrets Scan",
+      "status": "PASS",
+      "detail": "0 hits across 71 files"
+    },
+    {
+      "control": "SQL Guardrail Suite",
+      "status": "PASS",
+      "detail": "4/4 cases passed"
+    },
+    {
+      "control": "Read-Only API Methods",
+      "status": "PASS",
+      "detail": "4 routes, all GET=True"
+    },
+    {
+      "control": "PII Column Exposure",
+      "status": "WARN",
+      "detail": "CSV=0, raw superstore=3 cols"
+    }
+  ],
+  "remediation": [
+    "Keep serving aggregated analytics from clean_data.csv / clean_data.parquet (0 PII columns).",
+    "Mask or omit customer/address fields before exposing raw superstore rows to external users.",
+    "Load GROQ_API_KEY solely via environment variables and keep .env in .gitignore."
+  ]
+}
