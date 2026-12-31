@@ -1,0 +1,42 @@
+{
+  "capstone": "P21 \u2014 3M Capstone: AI Data Analyst Platform (Weeks 1\u201312)",
+  "verified_at": "2026-12-31T13:48:24.843271+00:00",
+  "repository": "https://github.com",
+  "data_parity": {
+    "clean_data_rows": 9993,
+    "distinct_orders": 5009,
+    "csv_total_revenue": 2296919.49,
+    "duckdb_parquet_total_revenue": 2296919.49,
+    "avg_order_value": 458.56,
+    "sqlite_raw_rows": 10800,
+    "sqlite_raw_sales": 2297200.86
+  },
+  "tracking_runs_logged": 9,
+  "projected_6m_ensemble_revenue": 354105.17,
+  "consensus_anomalies_3_of_3": 0,
+  "secret_scan_hits": 0,
+  "api_smoke_tests": {
+    "/health": 200,
+    "/kpis": 200,
+    "/executive-summary": 200,
+    "/recommendations": 200
+  },
+  "artifacts_present": "15/15",
+  "artifact_details": {
+    "clean_data.csv": true,
+    "clean_data.parquet": true,
+    "project1_analytics.db": true,
+    "week8_day1_groq_summary.json": true,
+    "week8_day2_recommendations.json": true,
+    "week8_day3_executive_report.pptx": true,
+    "week8_day4_api.py": true,
+    "week8_day4_openapi.json": true,
+    "week9_mlflow.db": true,
+    "week10_day4_streamlit_app.py": true,
+    "week10_day5_forecast_summary.json": true,
+    "week11_day5_stakeholder_deck.pptx": true,
+    "week12_day3_security_audit.json": true,
+    "week12_day4_demo_script.json": true,
+    "README.md": true
+  }
+}
