@@ -1,0 +1,35 @@
+{
+  "iterations_per_engine": 15,
+  "storage_kb": {
+    "clean_data_csv": 1448.9,
+    "clean_data_parquet_zstd": 132.6
+  },
+  "cache_stats": {
+    "hits": 14,
+    "misses": 1,
+    "ttl_seconds": 300
+  },
+  "parity_totals": {
+    "pandas": 2296919.48,
+    "duckdb_parquet": 2296919.49,
+    "cached": 2296919.49
+  },
+  "benchmarks": [
+    {
+      "engine": "Pandas read_csv",
+      "avg_ms": 26.317
+    },
+    {
+      "engine": "DuckDB CSV",
+      "avg_ms": 36.73
+    },
+    {
+      "engine": "DuckDB Parquet",
+      "avg_ms": 4.777
+    },
+    {
+      "engine": "DuckDB + TTL Cache",
+      "avg_ms": 0.4125
+    }
+  ]
+}
